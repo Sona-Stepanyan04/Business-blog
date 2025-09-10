@@ -27,7 +27,7 @@ main {
 
     .block {
         background-color: white;
-        width: fit-content;
+        max-width: 620px;
         border-radius: 1rem;
         overflow: hidden;
 
@@ -35,18 +35,19 @@ main {
             display: flex;
             flex-direction: column;
             justify-content: center;
-            width: max-content;
+            width: 100%;
+            position: relative;
 
 
             img:nth-child(1) {
-                width: 38.875rem;
+                width: 100%;
             }
 
 
             img:nth-child(2) {
                 position: absolute;
-                bottom: 19rem;
-                width: 38.875rem;
+                bottom: -1px;
+                width: 100%;
             }
         }
 
@@ -106,15 +107,6 @@ main {
         font-size: 14px;
     }
 
-        main {
-        & .block {
-            & .img {
-                img:nth-child(2) {
-                    bottom: 22.8rem;
-                }
-            }
-        }
-    }
 }
 
 @media only screen and (max-width: 720px) {
@@ -122,29 +114,11 @@ main {
         font-size: 11px;
     }
 
-    main {
-        & .block {
-            & .img {
-                img:nth-child(2) {
-                    bottom: 30.5rem;
-                }
-            }
-        }
-    }
 }
 
-@media only screen and (max-width: 460px){
-    :root{
+@media only screen and (max-width: 460px) {
+    :root {
         font-size: 10px;
     }
 
-        main {
-        & .block {
-            & .img {
-                img:nth-child(2) {
-                    bottom: 34.45rem;
-                }
-            }
-        }
-    }
 }
